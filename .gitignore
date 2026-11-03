@@ -14,3 +14,19 @@ env/
 .DS_Store
 
 Thumbs.db
+
+.env
+.env.*
+!.env.example
+
+# Dataset and generated ML models
+dataset/
+ml/*.pkl
+
+# Temporary files
+inspection_output.txt
+project-structure.txt
+
+# Backup files
+frontend_backup/
+frontend/src/App_backup.jsx

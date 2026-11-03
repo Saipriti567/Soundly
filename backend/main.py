@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.routers import recommendation
+from backend.routers import recommendation, chat
 
 app = FastAPI(
     title="AI Music Recommendation Platform",
@@ -19,6 +19,7 @@ app.add_middleware(
 
 # Include Recommendation Router
 app.include_router(recommendation.router)
+app.include_router(chat.router)
 
 @app.get("/")
 def home():
